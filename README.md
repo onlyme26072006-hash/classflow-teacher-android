@@ -2,6 +2,13 @@
 
 A clean white-and-blue Android application built with Flutter for classroom teachers, featuring a 100% English interface, wavy-bordered tool cards, and smooth animations.
 
+## Download APK
+
+- **Modern Android phones (64-bit ARM, recommended — 18 MB):**
+  [`releases/ClassFlow-v1.0.0-arm64-v8a.apk`](https://github.com/onlyme26072006-hash/classflow-teacher-android/raw/main/releases/ClassFlow-v1.0.0-arm64-v8a.apk)
+- **Older 32-bit Android devices (15.6 MB):**
+  [`releases/ClassFlow-v1.0.0-armeabi-v7a.apk`](https://github.com/onlyme26072006-hash/classflow-teacher-android/raw/main/releases/ClassFlow-v1.0.0-armeabi-v7a.apk)
+
 ## Features
 
 1. **Random Number Picker**
@@ -26,5 +33,3 @@ flutter analyze
 flutter test
 flutter build apk --release
 ```
-
-The release APK is generated at `build/app/outputs/flutter-apk/app-release.apk`.
